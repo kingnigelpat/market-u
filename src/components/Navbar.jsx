@@ -5,6 +5,7 @@ import { auth, db } from '../firebase';
 import { signOut } from 'firebase/auth';
 import { collection, query, where, onSnapshot } from 'firebase/firestore';
 import { LogOut, Sun, Moon, Store, User, ChevronDown, ShieldCheck, PlusCircle, Compass, Bell, Settings, Bookmark, LayoutDashboard, Search, Heart, Megaphone, MessageCircle, GraduationCap, Utensils } from 'lucide-react';
+import ChristmasLogoMark from './ChristmasLogoMark';
 
 const Navbar = () => {
     const { isAuthenticated, isSeller, isAdmin, userRole, currentUser } = useAuth();
@@ -72,7 +73,7 @@ const Navbar = () => {
         <nav className="app-navbar">
             <div className="container app-navbar-inner">
                 <Link to={isAuthenticated ? '/market' : '/'} className="app-navbar-logo">
-                    <div className="nav-logo-mark">M</div>
+                    <ChristmasLogoMark size={32} />
                     <span className="hide-on-mobile nav-logo-text">arketU</span>
                 </Link>
 
