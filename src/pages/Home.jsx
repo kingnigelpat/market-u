@@ -47,6 +47,7 @@ import AdCarousel from '../components/AdCarousel';
 import { subscribeToActiveAds } from '../utils/adService';
 import { INSTITUTIONS, SUPPORTED_SCHOOL, DEFAULT_CAMPUS } from '../data/institutions';
 import CampusSwitcher from '../components/CampusSwitcher';
+import ChristmasLogoMark, { MerryChristmasBadge } from '../components/ChristmasLogoMark';
 
 const CATEGORIES = [
     { key: 'all', label: 'All', Icon: Grid },
@@ -266,9 +267,11 @@ const Home = () => {
                     <div className="market-hero-top">
                         <div style={{ display: 'flex', flexDirection: 'column', gap: '0.35rem' }}>
                             <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem', flexWrap: 'wrap' }}>
+                                <ChristmasLogoMark size={34} />
                                 <h1 className="market-greeting">
-                                    {isAuthenticated ? `Hey, ${firstName} 👋` : 'Market-U 🛒'}
+                                    {isAuthenticated ? `Hey, ${firstName} 👋` : 'Market-U'}
                                 </h1>
+                                <MerryChristmasBadge />
                                 {/* Role tag */}
                                 {isAuthenticated && (
                                     <span style={{

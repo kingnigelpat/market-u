@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { Mail, Globe, ArrowRight, Smartphone, Share, Download, Sparkles, Shield, Zap } from 'lucide-react';
+import ChristmasLogoMark, { MerryChristmasBadge } from './ChristmasLogoMark';
 
 const Footer = () => {
   return (
@@ -36,8 +37,9 @@ const Footer = () => {
         <div className="footer-grid">
           <div className="footer-brand-section">
             <div className="footer-logo">
-              <div className="footer-logo-mark">M</div>
-              <span>arketU</span>
+              <ChristmasLogoMark size={32} variant="dark" />
+              <span className="footer-logo-text">arketU</span>
+              <MerryChristmasBadge variant="dark" className="footer-xmas-pill" />
             </div>
             <p className="footer-tagline">The campus marketplace where students buy, sell, and connect safely.</p>
             <div className="footer-features-mini">
@@ -227,24 +229,12 @@ const Footer = () => {
         .footer-logo {
           display: flex;
           align-items: center;
-          gap: 0.375rem;
+          gap: 0.45rem;
+          flex-wrap: wrap;
           margin-bottom: 0.75rem;
         }
 
-        .footer-logo-mark {
-          width: 32px; height: 32px;
-          background: var(--gradient-primary);
-          border-radius: 8px;
-          display: flex;
-          align-items: center;
-          justify-content: center;
-          font-family: var(--font-display);
-          font-weight: 800;
-          font-size: 1rem;
-          color: white;
-        }
-
-        .footer-logo span {
+        .footer-logo-text {
           font-family: var(--font-display);
           font-weight: 800;
           font-size: 1.25rem;
@@ -253,6 +243,10 @@ const Footer = () => {
           -webkit-background-clip: text;
           -webkit-text-fill-color: transparent;
           background-clip: text;
+        }
+
+        .footer-xmas-pill {
+          margin-left: 0.25rem;
         }
 
         .footer-tagline {
